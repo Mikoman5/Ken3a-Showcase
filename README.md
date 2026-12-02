@@ -15,8 +15,9 @@ In production, used daily by cleaning companies · English & French · [ken3a.co
 > Every screenshot and clip comes from the app's demo company, so the names, addresses and amounts are made up.
 > Every image has a light and a dark version, and shows the one that matches your screen.
 
-<!-- VIDEO: edit this file on github.com and drag upload-to-github/ken3a-tour.mp4 onto this line.
-     GitHub uploads it and puts a playable link here. Then delete this comment. -->
+https://github.com/user-attachments/assets/af390866-0cca-4201-bc33-22049373e23a
+
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="media/home-dark.webp">
